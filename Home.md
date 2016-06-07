@@ -14,3 +14,5 @@ Set up a SSH Tunnel in terminal
 ```
 ssh -R 9000:localhost:9000 username_goes_here@hostname_goes_here
 ```
+
+Turn on the Xdebug Helper in browser & Add breakpoint & Start Listening for PHP Debug Connections, then we can debug now.
