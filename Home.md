@@ -4,4 +4,13 @@ When we [Remote Deploy](https://confluence.jetbrains.com/display/PhpStorm/Deploy
 3. Configure [PhpStorm Preference](https://www.jetbrains.com/help/phpstorm/2016.1/configuring-xdebug.html)  
 4. Set up [SSH Tunnel](https://confluence.jetbrains.com/display/PhpStorm/Remote+debugging+in+PhpStorm+via+SSH+tunnel)  
 
-Supposed we have a remote deployment as ![remote deployment](file:///Users/argomarz/Desktop/remote%20deployment.png)
+Supposed we have a remote deployment as 
+
+Then we should add a remote PHP interpreter
+
+When we passed the debugger validation
+
+Set up a SSH Tunnel in terminal  
+```
+ssh -R 9000:localhost:9000 username_goes_here@hostname_goes_here
+```
