@@ -27,9 +27,14 @@ docker-compose build php-fpm workspace
 docker-compose down && docker-compose up -d nginx mysql
 
 # PHPSTORM配置
-## Preferences > Language & Frameworks > Debug > Xdebug
+## Preferences > Language & Frameworks > PHP  
+### Debug > Xdebug
 **Debug port: 9001** //同xdebug.ini配置;  
 [√] Can accept external connections //浏览器可以不用打开调试插件, 如chrome xdebug helper, Postman也能触发;  
-**其他不用做任何配置，保持默认即可，包括DBGP proxy, Servers, 全都不用额外配置**
+### Servers
+Name: laradock //同laradock .env文件中 PHP_IDE_CONFIG=serverName=laradock配置项  
+Host: 10.0.75.1 //同laradock .env文件中 DOCKER_HOST_IP=10.0.75.1  
+Mappings: <absolute_project_root> ~ /var/www/<project_name>  
+**Servers配置不影响Xdebug触发，但会跳转不到对应的代码位置**
 
-### 打开Start Listening fro PHP Debug Connections, 设置断点，开始调试吧
+### 其他保持默认配置即可， 打开Start Listening fro PHP Debug Connections, 设置断点，开始调试吧
